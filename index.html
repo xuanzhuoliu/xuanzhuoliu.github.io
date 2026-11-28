@@ -111,10 +111,12 @@
 <section id="news">
   <h2>News</h2>
   <ul class="news" id="newslist">
+    <li><span class="d">Nov 2026</span><span><a href="https://arxiv.org/abs/2611.32148">RetraQ</a> is now on arXiv.</span></li>
+    <li><span class="d">Nov 2026</span><span><a href="https://arxiv.org/abs/2611.16386">Critic-Gated Event Memory</a> accepted to the CoRL 2026 RoboMEM Workshop.</span></li>
     <li><span class="d">Sep 2026</span><span>Started my M.S. in Electrical Engineering at Stanford.</span></li>
     <li><span class="d">Jun 2026</span><span>Graduated from CUHK-Shenzhen with the Presidential Award for Outstanding Students.</span></li>
     <li><span class="d">May 2026</span><span>Joined the AgiBot Embodied Research Center in Shanghai as a research intern.</span></li>
-    <li><span class="d">Oct 2025</span><span>Top-two finish worldwide at the IROS 2025 AgiBot Manipulation Challenge; received the Rising Tech Talent award.</span></li>
+    <li class="more"><span class="d">Oct 2025</span><span>Top-two finish worldwide at the IROS 2025 AgiBot Manipulation Challenge; received the Rising Tech Talent award.</span></li>
     <li class="more"><span class="d">Jul 2025</span><span>Joined the Machine Learning Group at Microsoft Research Asia as a Stars of Tomorrow intern.</span></li>
     <li class="more"><span class="d">Oct 2024</span><span>Our ICSR 2024 paper received the Best Student Paper Award.</span></li>
     <li class="more"><span class="d">Oct 2024</span><span>Began a visiting year at the University of Oxford (St Hilda's College).</span></li>
@@ -138,6 +140,49 @@
       <div class="authors"><span class="me">Xuanzhuo Liu</span>, Chen Wu, Shuai Yuan, Chuankang Li, Maoqing Yao, Guanghui Ren</div>
       <div class="venue">Under review, 2026</div>
       <div class="tldr">Reliable critic guidance for flow policies, constrained to the data manifold. Real robot: 55% &rarr; 98% success after 30 minutes of online RL.</div>
+      <div class="plinks"><a href="https://arxiv.org/abs/2611.32148">arXiv</a></div>
+    </div>
+  </div>
+
+  <!-- HORN (under double-blind review: no venue name or submission ID on the page) -->
+  <div class="pub">
+    <div class="media">
+      <video src="media/horn_thumb.mp4" poster="media/horn_thumb.jpg" autoplay muted loop playsinline></video>
+    </div>
+    <div>
+      <div class="title"><span class="tag">preprint</span>HORN: Harnessing Off-policy Reinforcement Learning through Latent Noise for Fast and Reliable Robot Manipulation</div>
+      <!-- TODO: author list, e.g. <div class="authors">…, <span class="me">Xuanzhuo Liu</span>, …</div> -->
+      <div class="venue">Under review, 2026</div>
+      <div class="tldr">Four coordinates of the flow-matching noise become knobs for tempo and path, so a lightweight RL actor can steer a frozen policy to be faster and more reliable: 99.0% average success on LIBERO with 1.56&times; shorter episodes, and gains in both success and speed on three real-robot tasks.</div>
+      <div class="plinks"><a href="media/horn_demo.mp4">video</a></div>
+    </div>
+  </div>
+
+  <!-- CGEM, CoRL 2026 RoboMEM workshop -->
+  <div class="pub">
+    <div class="media">
+      <svg viewBox="0 0 160 100" role="img" aria-label="Critic success estimate over time; only large jumps are written to memory" style="width:100%;height:100%;display:block">
+        <line x1="10" y1="70" x2="150" y2="70" stroke="var(--line2)" stroke-width="1"/>
+        <text x="10" y="13" font-size="7.5" fill="var(--faint)" font-style="italic">critic p(success)</text>
+        <polyline fill="none" stroke="var(--muted)" stroke-width="1.4" stroke-linejoin="round"
+          points="10,61 18,60 26,62 34,60 40,61 44,46 52,47 60,45 68,47 74,46 78,59 86,58 94,60 100,58 104,37 112,38 120,36 126,37 130,22 138,23 146,21 150,22"/>
+        <circle cx="44" cy="46" r="3" fill="var(--accent)"/>
+        <circle cx="78" cy="59" r="3" fill="var(--award)"/>
+        <circle cx="104" cy="37" r="3" fill="var(--accent)"/>
+        <circle cx="130" cy="22" r="3" fill="var(--accent)"/>
+        <text x="10" y="88" font-size="7.5" fill="var(--faint)" font-style="italic">memory</text>
+        <rect x="44" y="80" width="14" height="10" rx="2" fill="var(--accent)"/>
+        <rect x="62" y="80" width="14" height="10" rx="2" fill="none" stroke="var(--award)" stroke-dasharray="2 1.5"/>
+        <rect x="80" y="80" width="14" height="10" rx="2" fill="var(--accent)"/>
+        <rect x="98" y="80" width="14" height="10" rx="2" fill="var(--accent)"/>
+      </svg>
+    </div>
+    <div>
+      <div class="title"><span class="tag">workshop</span>Remember What Changes the Odds: Critic-Gated Event Memory for Long-Horizon Manipulation</div>
+      <div class="authors"><span class="me">Xuanzhuo Liu</span>, Chuankang Li, Maoqing Yao, Guanghui Ren</div>
+      <div class="venue">CoRL 2026 RoboMEM Workshop</div>
+      <div class="tldr">Remember only the moments that change the odds of success. Storing events that shift the critic&rsquo;s estimate, plus failures until they are fixed, reaches 88% success in a ten-subtask diagnostic environment where observation windows and uniform memory reach 0%.</div>
+      <div class="plinks"><a href="https://arxiv.org/abs/2611.16386">arXiv</a></div>
     </div>
   </div>
 
@@ -374,7 +419,7 @@ fetch('blog/posts.json').then(r => r.json()).then(posts => {
 </section>
 
 <footer>
-  &copy; 2026 Xuanzhuo Liu · Last updated October 2026
+  &copy; 2026 Xuanzhuo Liu · Last updated November 2026
 </footer>
 
 </main>
